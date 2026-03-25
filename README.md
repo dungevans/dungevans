@@ -17,8 +17,8 @@ My primary research interests include:
 - 🌌 **Quantum Computing & QML:** Investigating Quantum Machine Learning (QML) algorithms, quantum circuit optimization, and exploring how quantum states can be leveraged to accelerate deep learning training processes.
 - 🔗 **The Classical-Quantum Bridge:** Exploring theoretical and applied methods to achieve quantum advantage in AI tasks that are currently intractable for classical supercomputers.
 
-- 🔭 **Currently working on:** Applying Quantum Algorithms to accelerate the training and inference of Large Language Models
-- 📝 **Reading:** Research papers on leveraging Quantum Computing to enhance the performance and efficiency of LLMs and Federated Learning (FL)..
+- 🔭 **Currently working on:** Applying Quantum Algorithms to accelerate the training and inference of Large Language Models.
+- 📝 **Reading:** Research papers on leveraging Quantum Computing to enhance the performance and efficiency of LLMs and Federated Learning (FL).
 - 📫 **Reach me at:** [tuandung171206@gmail.com] or connect with me on [LinkedIn](insert-your-linkedin-link).
 
 ---
