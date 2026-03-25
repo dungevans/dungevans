@@ -17,9 +17,9 @@ My primary research interests include:
 - 🌌 **Quantum Computing & QML:** Investigating Quantum Machine Learning (QML) algorithms, quantum circuit optimization, and exploring how quantum states can be leveraged to accelerate deep learning training processes.
 - 🔗 **The Classical-Quantum Bridge:** Exploring theoretical and applied methods to achieve quantum advantage in AI tasks that are currently intractable for classical supercomputers.
 
-- 🔭 **Currently working on:** [Insert your current research topic, e.g., Parameter-Efficient Fine-Tuning (PEFT) for LLMs / Quantum Neural Networks].
-- 📝 **Reading:** Research papers on [Insert topic, e.g., Quantum Error Correction / Attention Mechanisms].
-- 📫 **Reach me at:** [Insert your email] or connect with me on [LinkedIn](insert-your-linkedin-link).
+- 🔭 **Currently working on:** Applying Quantum Algorithms to accelerate the training and inference of Large Language Models
+- 📝 **Reading:** Research papers on leveraging Quantum Computing to enhance the performance and efficiency of LLMs and Federated Learning (FL)..
+- 📫 **Reach me at:** [tuandung171206@gmail.com] or connect with me on [LinkedIn](insert-your-linkedin-link).
 
 ---
 
@@ -36,6 +36,7 @@ My primary research interests include:
 **Quantum Computing & Core Tools**
 <p>
   <img src="https://img.shields.io/badge/Qiskit-%236929C4.svg?style=for-the-badge&logo=Qiskit&logoColor=white" alt="Qiskit"/>
+  <img src="https://img.shields.io/badge/PennyLane-%231D1D1D.svg?style=for-the-badge&logo=PennyLane&logoColor=white" alt="PennyLane"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=LaTeX&logoColor=white" alt="LaTeX"/>
