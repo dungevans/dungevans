@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Dung Evans 👋</h1>
+<h1 align="center">Hi there, I'm Evans 👋</h1>
 <h3 align="center">AI & Quantum Computing Researcher</h3>
 
 <p align="center">
