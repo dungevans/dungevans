@@ -24,18 +24,11 @@ My core research interests include:
 
 - 🔭 **Currently working on:** Quantum-assisted optimization for satellite optical links, physical layer security, and QRL control pipelines.
 - 📝 **Reading:** Research papers on Quantum Control in Optics, Physical Layer Security (PLS), and QRL for Non-Terrestrial Networks (NTN).
-- 🧪 **PennyLane Account:** [Explore my PennyLane Profile & Demos](https://pennylane.ai/profile/YOUR_PENNYLANE_USERNAME) *(replace with your link)*
+- 🧪 **PennyLane Account:** [Explore my PennyLane Profile & Demos](https://pennylane.ai/profile/dungdeliva)
 - 📫 **Reach me at:** [tuandung171206@gmail.com](mailto:tuandung171206@gmail.com) or connect with me on [LinkedIn](insert-your-linkedin-link).
 
 ---
 
-### 🚀 Current Projects & Workspace
-*(Khu vực để bạn cập nhật các dự án/repo đang triển khai)*
-- **[Project Name 1]:** Brief description of your optical/PLS/ATP project — `[Link to Repo]`
-- **[Project Name 2]:** Brief description of your QRL/optimization project — `[Link to Repo]`
-- **[Upcoming Work]:** *(Add notes, paper drafts, or milestones here)*
-
----
 
 ### 🏆 Quantum Certificates & Achievements
 *(Dán link ảnh chứng chỉ của bạn vào thuộc tính `src="..."` bên dưới — bạn có thể kéo thả ảnh trực tiếp vào trình soạn thảo README trên GitHub để lấy link tự động)*
@@ -69,13 +62,6 @@ My core research interests include:
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
 </p>
 
-**AI, RL & Core Tools**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=LaTeX&logoColor=white" alt="LaTeX"/>
-</p>
 
 ---
 
