@@ -19,8 +19,7 @@ I am a researcher working at the intersection of **Quantum Computing**, **Optica
 My core research interests include:
 - 📡 **Quantum Computing for Optical Communications:** Applying quantum algorithms to **Optical Control** and **Physical Layer Security (PLS)** to build resilient, ultra-secure communication channels.
 - 🛰️ **Communication Systems Optimization:** Modeling and optimizing free-space optical (FSO) and satellite networks, specifically focusing on **Acquisition, Tracking, and Pointing (ATP) for satellite** laser links.
-- 🤖 **Quantum Reinforcement Learning (QRL):** Developing QRL frameworks (e.g., Q-MAPPO, QAOA-based policies) for dynamic control and real-time decision-making in complex networks.
-- 🌌 **Quantum Machine Learning (QML) *(Secondary Focus)*:** Exploring hybrid quantum-classical neural networks as supporting tools for data-driven tasks.
+
 
 - 🔭 **Currently working on:** Quantum-assisted optimization for satellite optical links, physical layer security, and QRL control pipelines.
 - 📝 **Reading:** Research papers on Quantum Control in Optics, Physical Layer Security (PLS), and QRL for Non-Terrestrial Networks (NTN).
