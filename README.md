@@ -316,7 +316,8 @@ My core research interests include:
   &nbsp;&nbsp;
   <!-- Certificate 2 -->
   <a href="LINK_TO_VERIFY_CERT_2">
-    <img src="https://via.placeholder.com/300x200?text=Quantum+Certificate+2" alt="Certificate 2" width="45%" />
+    <img src="[QBronze187-219.pdf](https://github.com/user-attachments/files/36632148/QBronze187-219.pdf)
+" alt="Certificate 2" width="45%" />
   </a>
 </p>
 
