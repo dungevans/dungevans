@@ -25,20 +25,23 @@ My core research interests include:
 - 📫 **Reach me at:** [tuandung171206@gmail.com](mailto:tuandung171206@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME).
 
 ---
-
 ### 🏆 Quantum Certificates & Achievements
 
 <p align="center">
-  <!-- Certificate 1: QHack 2026 Coding Challenge Top 100 -->
+  <!-- Chứng chỉ QHack 2026 -->
   <a href="https://pennylane.ai/profile/dungdeliva">
-    <img src="https://assets.cloud.pennylane.ai/certificates/thumbnails/Q26.png" alt="QHack 2026 Coding Challenge Top 100" width="45%" />
+    <img src="./assets/qhack2026.png" alt="QHack 2026 Coding Challenge Top 100 - Dung Tran Tuan" width="45%" />
   </a>
   &nbsp;&nbsp;
-  <!-- Certificate 2: thay link ảnh chứng chỉ thứ 2 của bạn vào đây -->
-  <a href="LINK_TO_VERIFY_CERT_2">
-    <img src="https://via.placeholder.com/300x200?text=Quantum+Certificate+2" alt="Certificate 2" width="45%" />
+  <!-- Chứng chỉ QBronze: bấm vào ảnh sẽ mở file PDF gốc -->
+  <a href="./assets/QBronze187-219.pdf">
+    <img src="./assets/qbronze187-219.png" alt="QBronze Qiskit Diploma - Tran Tuan Dung" width="45%" />
   </a>
 </p>
+
+- 🥇 **QHack 2026 Coding Challenge Top 100:** Awarded to **Dung Tran Tuan** for ranking within the top 11–100 teams in the **QHack 2026: Quantum Coding Championship** by Xanadu / PennyLane (December 8, 2026).
+- 🎓 **QBronze using Qiskit — QWorld Diploma (No. QBronze187-219):** Awarded to **Tran Tuan Dung** for successfully completing the QWorld OQI Pre-Hackathon training programme 2026 using QWorld's introductory tutorial **Bronze-Qiskit** (May–June 2026).
+- 📄 **QBronze PDF:** [Xem / tải chứng chỉ QBronze (PDF)](./assets/QBronze187-219.pdf)
 
 - 🥇 **QHack 2026 Coding Challenge Top 100:** Placed within the top 11–100 teams in the QHack 2026 Quantum Coding Championship (Xanadu, Dec 2026).
 
